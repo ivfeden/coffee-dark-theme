@@ -1,0 +1,111 @@
+/* Coffee Dark (на базе Coffee Gold 3.7.2, MIT) — наша кофейная палитра */
+
+body.theme-light {
+  --background-primary: #f7eedd;
+  --background-primary-alt: #f7eedd;
+  --background-secondary: #ecdfc8;
+  --background-secondary-alt: #ecdfc8;
+  --background-modifier-form-field: #f7eedd;
+  --background-modifier-border: #a9835a;
+  --background-modifier-border-hover: #a9835a;
+  --background-modifier-border-focus: #8a5a2b;
+  --background-modifier-hover: color-mix(in srgb, #8a5a2b 12%, #ecdfc8);
+  --background-modifier-active-hover: color-mix(in srgb, #8a5a2b 18%, #ecdfc8);
+  --text-normal: #2e1c10;
+  --text-muted: #6b5138;
+  --text-faint: #6b5138;
+  --text-accent: #a8712f;
+  --text-accent-hover: #8a5a2b;
+  --text-on-accent: #f7eedd;
+  --interactive-accent: #a8712f;
+  --interactive-accent-hover: #8a5a2b;
+  --text-selection: color-mix(in srgb, #a8712f 25%, #f7eedd);
+  --text-highlight-bg: color-mix(in srgb, #d4a05a 30%, #f7eedd);
+  --color-blue: #a8712f;
+  --color-orange: #86430f;
+  --color-green: #42633a;
+  --color-purple: #7a5230;
+  --code-background: #ecdfc8;
+  --code-normal: #2e1c10;
+  --code-comment: #6b5138;
+  --code-function: #a8712f;
+  --code-keyword: #7a5230;
+  --code-string: #42633a;
+  --link-color: #a8712f;
+  --link-color-hover: var(--text-accent-hover);
+  --link-unresolved-color: var(--text-muted);
+  --link-unresolved-opacity: 1;
+  --link-external-color: #42633a;
+  --link-external-color-hover: #304c2a;
+  --icon-color: #6b5138;
+  --nav-item-color: #6b5138;
+  --nav-item-color-active: #2e1c10;
+  --tab-text-color: #6b5138;
+}
+
+body.theme-dark {
+  --background-primary: #1e1209;
+  --background-primary-alt: #1e1209;
+  --background-secondary: #332215;
+  --background-secondary-alt: #332215;
+  --background-modifier-form-field: #1e1209;
+  --background-modifier-border: #8a6b45;
+  --background-modifier-border-hover: #8a6b45;
+  --background-modifier-border-focus: #d4a05a;
+  --background-modifier-hover: color-mix(in srgb, #d4a05a 12%, #332215);
+  --background-modifier-active-hover: color-mix(in srgb, #d4a05a 18%, #332215);
+  --text-normal: #f7f0e0;
+  --text-muted: #d9c4a0;
+  --text-faint: #c0a880;
+  --text-accent: #d4a05a;
+  --text-accent-hover: #e0b570;
+  --text-on-accent: #1e1209;
+  --interactive-accent: #d4a05a;
+  --interactive-accent-hover: #e0b570;
+  --text-selection: color-mix(in srgb, #d4a05a 25%, #1e1209);
+  --text-highlight-bg: color-mix(in srgb, #e8b578 23%, #1e1209);
+  --color-blue: #d4a05a;
+  --color-orange: #e8b578;
+  --color-green: #bfd695;
+  --color-purple: #e0b570;
+  --code-background: #332215;
+  --code-normal: #f7f0e0;
+  --code-comment: #d9c4a0;
+  --code-function: #d4a05a;
+  --code-keyword: #e0b570;
+  --code-string: #bfd695;
+  --link-color: #d4a05a;
+  --link-color-hover: var(--text-accent-hover);
+  --link-external-color: #bfd695;
+  --link-external-color-hover: #dce9b5;
+  --icon-color: #d9c4a0;
+  --nav-item-color: #d9c4a0;
+  --nav-item-color-active: #f7f0e0;
+  --tab-text-color: #d9c4a0;
+}
+
+body { --h1-color: var(--text-accent); --h2-color: var(--text-normal); }
+.workspace-split.mod-left-split { border-inline-end: 1px solid var(--background-modifier-border); }
+.menu, .modal { border: 1px solid var(--background-modifier-border); }
+
+.is-mobile .markdown-source-view.mod-cm6 .cm-contentContainer > .cm-content {
+  padding-inline: 8px;
+}
+
+.workspace-leaf-content :focus-visible,
+.modal :focus-visible,
+.menu :focus-visible {
+  outline: 2px solid var(--text-accent);
+  outline-offset: -2px;
+}
+
+.workspace-leaf-content button.mod-cta:focus-visible,
+.modal button.mod-cta:focus-visible,
+.menu button.mod-cta:focus-visible {
+  outline-color: var(--text-on-accent);
+}
+
+.markdown-rendered .list-bullet::after,
+.markdown-source-view .list-bullet::after {
+  background-color: var(--text-muted);
+}
